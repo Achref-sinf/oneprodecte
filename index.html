@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>صفحة طلب منتج</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- المنتج -->
+  <section class="product">
+    <h1 id="product-name">Casio watch</h1>
+
+    <div class="price-box">
+      <span class="old-price">2000 دج</span>
+      <span class="price" id="product-price">1600 دج</span>
+    </div>
+
+    <img id="product-image" src="w1.jpg" alt="product">
+
+    <p id="product-desc">
+    Respect, Power, Bananaa ...
+    </p>
+  </section>
+
+  <!-- فورم الطلب -->
+  <section class="order">
+    <h2>معلومات الطلب</h2>
+
+    <form id="orderForm">
+      <input type="text" name="name" placeholder="الاسم واللقب" required>
+      <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+
+      <select name="wilaya" id="wilaya" required>
+          <option value="">اختر الولاية</option>
+      </select>
+
+
+      <input type="text" name="address" placeholder="العنوان" required>
+
+      <div class="qty">
+        <button type="button" onclick="changeQty(-1)">-</button>
+        <input type="number" name="quantity" id="qty" value="1" min="1">
+        <button type="button" onclick="changeQty(1)">+</button>
+      </div>
+      <!-- ملخص السعر -->
+      <div class="summary">
+        <p>سعر المنتج: <strong id="productPrice">2500</strong> دج</p>
+        <p>سعر التوصيل: <strong id="deliveryPrice">0</strong> دج</p>
+        <p class="total">
+          السعر الإجمالي: <strong id="totalPrice">2500</strong> دج
+        </p>
+      </div>
+
+
+      <button type="submit" class="buy">اشترِ الآن</button>
+    </form>
+
+    <p id="message"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

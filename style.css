@@ -1,0 +1,72 @@
+body {
+  font-family: Arial;
+  background: #f7f7f7;
+  padding: 10px;
+}
+
+.product, .order {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.product img {
+  max-width: 100%;  /* لا تتجاوز عرض العنصر الحاوي */
+  height: auto;     /* يحافظ على نسبة الارتفاع */
+  border-radius: 10px;
+  display: block;   /* لتجنب الفراغات أسفل الصورة */
+  margin: 0 auto;   /* لتوسيط الصورة أفقياً إذا أحببت */
+}
+
+
+.price-box {
+  font-size: 20px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  margin-left: 10px;
+}
+
+.price {
+  color: #2196f3;
+  font-weight: bold;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+}
+
+.qty {
+  display: flex;
+  gap: 10px;
+}
+
+.qty input {
+  text-align: center;
+}
+
+.summary {
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.summary .total {
+  font-size: 18px;
+  color: #2196f3;
+}
+
+
+.buy {
+  background: #2196f3;
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 8px;
+}
